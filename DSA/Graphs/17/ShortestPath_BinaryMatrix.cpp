@@ -4,8 +4,10 @@
 using namespace std;
 
 // Reference: LeetCode 1091 - Shortest Path in Binary Matrix
-// here proach is apply nor mal bfs with dijkstras relaxtion condition also we are using queue here instead of
-// priority queue because here the dist will always increase by 1 wherease in dijkstras the distance could have
+// here approach is apply normal bfs with dijkstras relaxtion condition also we are using queue here
+// instead of
+// priority queue because here the dist will always increase by 1 wherease in dijkstras the distance 
+// could have
 // increased by anyhting depending on the weight
 
 class Solution {

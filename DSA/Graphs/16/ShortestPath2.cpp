@@ -5,8 +5,10 @@
 using namespace std;
 
 // Reference: GeeksforGeeks problem "Shortest Path in Weighted Undirected Graph"
-// This is striver method lecture 35 where e are applying normal dijkstaras but also mainting a parent vector
-// and initializing the parent vector with the index itself then updating parent only when relxation condition is
+// This is striver method lecture 35 where e are applying normal dijkstaras but also mainting a parent
+// vector
+// and initializing the parent vector with the index itself then updating parent only when relxation 
+// condition is
 // true
 
 class Solution {
