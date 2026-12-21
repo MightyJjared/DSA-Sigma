@@ -25,7 +25,8 @@ public:
         vector<pair<int, pair<int, int>>>,
         greater<pair<int, pair<int, int>>>
         > pq;
-
+        
+        
         int r[] = {-1,0,0,1};
         int c[] = {0,-1,1,0};
 
@@ -42,7 +43,8 @@ public:
 
             // Checking if we have reached the last cell
             if(row == n-1 && col == m-1){
-                // here since it is min heap and this condition is true then we wont get a smaller final answer it will either be equal or greater
+            // here since it is min heap and this condition is true then we wont get a smaller final
+                // answer it will either be equal or greater
                 return dist[row][col];
             }
 
@@ -52,10 +54,13 @@ public:
 
                 if(nextrow < n && nextrow >= 0 && nextcol < m && nextcol >= 0){// checking basic boundary conditions
 
-                    int current_effort = abs(heights[row][col] - heights[nextrow][nextcol]); // calculating from heights array the abs difference
+                    int current_effort = abs(heights[row][col] - heights[nextrow][nextcol]);
+                     // calculating from heights array the abs difference
                     int maximum = max(effort, current_effort);
 
-                    if(maximum < dist[nextrow][nextcol]){ // We will only push into queue only when we get someone whose value is smaller then the value of distance matrix
+                    if(maximum < dist[nextrow][nextcol]){ 
+                    // We will only push into queue only when we get someone whose value is 
+                    // smaller then the value of distance matrix
                         dist[nextrow][nextcol] = maximum;
                         pq.push({maximum, {nextrow, nextcol}});
                     }

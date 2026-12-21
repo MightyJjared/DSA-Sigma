@@ -28,21 +28,21 @@ public:
 
         visited[node] = true;
         recPath[node] = true;
-        check[node] = 0;   // assume unsafe initially
+        check[node] = false;   // assume unsafe initially
 
         for (int itr : graph[node]) {
             if (!visited[itr]) {
                 if (isCycle(itr, graph, visited, recPath, check)) {
-                    check[itr] = 0;
+                    check[itr] = false;
                     return true;
                 }
             } else if (recPath[itr]) {
-                check[itr] = 0;
+                check[itr] = false;
                 return true;
             }
         }
 
-        check[node] = 1;   // safe node
+        check[node] = true;   // safe node
         recPath[node] = false;
         return false;
     }

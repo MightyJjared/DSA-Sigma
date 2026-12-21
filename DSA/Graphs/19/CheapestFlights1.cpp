@@ -13,8 +13,10 @@ using namespace std;
 //   k = max allowed stops
 
 /*
-here the intution is simple we are applying dijkstras but every time we prioritze weight in priorit queue but this time
-we are prioritizing stops and since stops will increase gradually one by one so we dont need priority queue 
+here the intution is simple we are applying dijkstras but every time we prioritze weight in 
+priorit queue but this time
+we are prioritizing stops and since stops will increase gradually one by one so we dont 
+need priority queue 
 */
 
 class Solution {
