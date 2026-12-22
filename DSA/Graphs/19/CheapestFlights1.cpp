@@ -5,8 +5,11 @@ using namespace std;
 
 // Strivers method this one is preferred
 // LeetCode 787: Cheapest Flights Within K Stops
-// Time Complexity:  O(m * k)
-// Space Complexity: O(m + n * k)
+// Time Complexity: O(V + E + E) = V + E
+// Building the adjacency list takes O(V + E).
+// In the BFS traversal, we can process at most K+1 levels of stops,
+// and each level can process up to E edges. therefore toral is E time for queue 
+// Therefore, overall time complexity is O(V + E).// Space Complexity: O(m + n * k)
 // where:
 //   n = number of cities
 //   m = number of flights
