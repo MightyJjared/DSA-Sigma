@@ -25,12 +25,14 @@ Space Complexity:
 - Map for storing counts → O(n)
 - Overall Space Complexity: O(n^2)
 */
+// also here instead of map we can use a simple vector or more simple just 2 variables
 
 
 class Solution {
 public:
     int findTheCity(int n, vector<vector<int>>& edges, int distanceThreshold) {
         vector<vector<int>> adj(n, vector<int>(n, 1e9));
+
 
         // Distance to itself = 0
         for(int i = 0; i < n; i++){

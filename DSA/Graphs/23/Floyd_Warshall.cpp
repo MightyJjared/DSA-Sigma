@@ -11,6 +11,10 @@ Space Complexity: O(n^2)   (for the dist matrix)
 Reference: GeeksforGeeks — Floyd Warshall Algorithm
 */
 
+// also here we can use dijkstra but if only the weights are all positive as dijkstra doesnt works for
+// negative weights and if all the weights are positive then time will be N * (ElogV) which is less
+// then n^3
+
 class Solution {
   public:
     int floydWarshall(vector<vector<int>> &dist) {
