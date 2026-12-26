@@ -56,6 +56,10 @@ class Solution {
                 for(auto itr : adj[currentnode]){
                     int neighbour = itr.first;
                     int weight = itr.second;
+                    // We can add a visited condition here to avoid pushing
+                    // already visited neighbours into the priority queue.
+                    // This is optional because visited nodes are already
+                    // handled when they are popped from the priority queue.
                     pq.push({{weight, neighbour}, currentnode});
                 }
             }

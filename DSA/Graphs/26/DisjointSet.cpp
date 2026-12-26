@@ -4,6 +4,7 @@ using namespace std;
 
 // Disjoint Set Union (Union-Find)
 // Time Complexity (amortized):
+// time for both find union by rank and size is (4α) which is almost constsant ie 1
 //   find() and unionByRank() → O(α(n)) ≈ constant time in practice
 // Space Complexity:
 //   O(n) for parent[] and rank[]
