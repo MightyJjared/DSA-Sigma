@@ -69,6 +69,7 @@ public:
                 if (newrow >= 0 && newrow < n && newcol >= 0 && newcol < n) {
                     if (distance < grid[newrow][newcol]) {
                         int newdistance = grid[newrow][newcol];
+                        
                         if (newrow == n - 1 && newcol == n - 1) {
                             return newdistance;
                         }
