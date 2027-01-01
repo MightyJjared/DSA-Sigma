@@ -24,6 +24,20 @@ using namespace std;
     Output: 4 2 1 3 6
     */
 
+// Top View of Binary Tree using BFS and Ordered Map
+// Approach:
+// 1. Perform level-order traversal using a queue.
+// 2. Maintain the horizontal distance of each node from the root.
+// 3. Store the first node encountered at each horizontal distance.
+// 4. Use a map to automatically maintain columns in sorted order.
+// 5. Print the stored values from leftmost to rightmost column.
+//
+// Time Complexity: O(N log N)
+// BFS visits each node once, and map operations take O(log N).
+//
+// Space Complexity: O(N)
+// Queue and map can store up to O(N) elements.
+
 class node{
     public:
     int data;

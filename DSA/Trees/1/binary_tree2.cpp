@@ -83,7 +83,7 @@ void inorderIterative(node* root){
 }
 
 // see strivers l11 video
-void postorderIterative(node* root){
+void postorderIterative(node* root){ // order (left -> right -> root) 
     stack<node*> s1, s2;
     if(root == NULL){
         return;

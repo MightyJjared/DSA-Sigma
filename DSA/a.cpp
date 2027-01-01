@@ -1,31 +1,68 @@
 #include <iostream>
 #include <vector>
+#include <queue>
 using namespace std;
 
-class Graph{
-    int v;
-    vector<pair<int,int>> *l;
-
+class node{
     public:
-    Graph(int v){
-        this -> v = v;
-        l = new vector<pair<int, int>> [v];
-    }
+    int data;
+    node* left;
+    node* right;
 
-    void addedge(int u, int v, int w){
-        l[u].push_back({v, w});
-        l[v].push_back({u, w});
+    node(int data){
+        this->data = data;
+        left = right = NULL;
     }
 };
 
-int main(){
-    Graph graph(5);
+static int idx = -1;
+node* binarytree(vector<int> preorder){
+    idx++;
+    if(preorder[idx] == -1){
+        return NULL;
+    }
 
-    graph.addedge(0,1,2);
-    graph.addedge(1,2,3);
-    graph.addedge(0,2,1);
-    graph.addedge(1,3,4);
-    graph.addedge(0,4,2);
-    printf("Hello World");
+    node* root = new node(preorder[idx]);
+    
+    root -> left = binarytree(preorder);
+    root -> right = binarytree(preorder);
+
+    return root;
+}
+
+void preorder(node* root){
+    if(root == NULL){
+        return;
+    }
+
+    cout << root -> data << " ";
+    preorder(root -> left);
+    preorder(root -> right);
+}
+
+void inorder(node* root){
+    if(root == NULL){
+        return;
+    }
+
+    inorder(root -> left);
+    cout << root -> data << " ";
+    inorder(root -> right);
+}
+
+void postorder(node* root){
+    if(root == NULL){
+        return;
+    }
+
+    postorder(root -> left);
+    postorder(root -> right);
+    cout << root -> data << " ";
+}
+
+int main(){
+    vector<int> preorder = {1,2,-1,-1,3,4,-1,-1,5,-1,-1};
+    node* root = binarytree(preorder);
+    postorder(root);
     return 0;
 }

@@ -62,13 +62,13 @@ int helper(node* root){
     }
 
     int left = helper(root->left);
-
+    int right = helper(root->right);
     // -1 means the left subtree is not balanced
     if(left == -1){
         return -1;
     }
 
-    int right = helper(root->right);
+    
 
     // -1 means the right subtree is not balanced
     if(right == -1){
